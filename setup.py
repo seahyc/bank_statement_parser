@@ -30,8 +30,8 @@ setup(
         "Programming Language :: Python :: 3.7",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.12",
     ],
-    python_requires='>=3.7, <3.9',  # Specify Python version constraint
     install_requires=[
         "camelot-py==0.11.0",
         "cffi==1.17.1",
@@ -42,7 +42,6 @@ setup(
         "et-xmlfile==1.1.0",
         "ghostscript==0.7",
         "importlib_resources==6.4.5",
-        "numpy==1.24.4",
         "opencv-python==4.10.0.84",
         "openpyxl==3.1.5",
         "pandas==2.0.3",

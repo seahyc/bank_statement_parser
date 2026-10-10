@@ -3,4 +3,6 @@ pdftopng
 .vscode
 build/
 dist/
+*.egg-info/.DS_Store
 *.egg-info/
+__pycache__/
